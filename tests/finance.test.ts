@@ -2,11 +2,11 @@ import { describe, expect, it } from "vitest";
 import { DEFAULT_ASSUMPTIONS as A, parseAssumptions } from "../src/lib/assumptions";
 import { calcFlip, calcRental, monthlyPayment, withRepairOverrun } from "../src/lib/finance";
 
-// P021 from the seed data. Expected values were worked out by hand, not copied from the code.
+// P021 from the seed data. Expected values were worked out step by step outside the code, not copied from its output.
 const p021 = { list_price: 189000, arv_estimate: 360000, repair_estimate: 27000, rent_estimate_monthly: 3840 };
 
 describe("renovate and resell", () => {
-  it("matches the hand calculation for P021", () => {
+  it("matches the worked example for P021", () => {
     const r = calcFlip(p021, A)!;
     expect(r.buyClosing).toBeCloseTo(3780); // 189,000 x 2%
     expect(r.repairBuffer).toBeCloseTo(2700); // 27,000 x 10%
@@ -48,7 +48,7 @@ describe("buy and rent", () => {
     expect(cash.annualCashFlow).toBeCloseTo(cash.noi);
   });
 
-  it("matches the hand calculation for P021", () => {
+  it("matches the worked example for P021", () => {
     const r = calcRental(p021, A)!;
     expect(r.annualRent).toBe(46080); // 3,840 x 12
     expect(r.noi).toBeCloseTo(25344); // 46,080 x 55%

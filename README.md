@@ -2,9 +2,9 @@
 
 Pick 3 helps a real estate investor choose the 3 listings worth a closer look, out of 40, in under 10 minutes.
 
-**Live URL:** LIVE_URL
+**Live URL:** https://investor-marketplace-nine.vercel.app
 **Track:** 1. Investor Marketplace
-**Video walkthrough:** VIDEO_URL
+**Video walkthrough:** https://investor-marketplace-nine.vercel.app/walkthrough.mp4
 
 ## The problem
 
@@ -62,7 +62,7 @@ Full list: [DECISION_LOG.md](DECISION_LOG.md)
 Needs Node 22 and a Postgres database on [Neon](https://neon.tech) (the app uses Neon's HTTP driver).
 
 ```sh
-git clone REPO_URL
+git clone https://github.com/yjack-coder/investor-marketplace.git
 cd investor-marketplace
 npm install
 cp .env.example .env.local   # then set DATABASE_URL
@@ -72,7 +72,7 @@ npm run dev                  # http://localhost:3000
 
 ## Tests
 
-`npm test` covers the return formulas against hand-worked numbers, a published loan-payment figure, missing inputs, each data check, ranking and duplicates, and the AI number check. `npm run typecheck` checks types.
+`npm test` covers the return formulas against separately worked examples, a published loan-payment figure, missing inputs, each data check, ranking and duplicates, and the AI number check. `npm run typecheck` checks types.
 
 ## AI usage
 

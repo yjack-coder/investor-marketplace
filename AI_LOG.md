@@ -24,7 +24,7 @@
 - P021 was worked out step by step and those values are fixed in the tests. The loan formula is tested against the published $599.55 payment on $100,000 at 6% for 30 years.
 - Tests cover missing inputs, the exact 70% boundary, an extra zero, duplicates, and damaged saved settings.
 - A browser script ran the whole flow at phone and desktop size: pick, refresh, a refused fourth pick, compare, and change an assumption.
-- WHAT_LIVE
+- The same browser script passed on the live site. A saved pick was also checked after a redeploy.
 
 ## What was done without AI
 

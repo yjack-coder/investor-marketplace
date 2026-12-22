@@ -38,7 +38,9 @@ Accounts, maps, photos, email alerts, an admin screen, and live AI chat. None of
 
 ## What broke
 
-BROKE
+- **The database settings did not load.** The connection string contains `&`, so loading `.env.local` through the shell failed. The seed stopped and every page returned an error. The seed script now reads the file with Node's own `--env-file` option.
+- **The first deploy had a different address than expected.** `investor-marketplace.vercel.app` was already taken, so I used the address Vercel assigned.
+- **One house took two of the top places**, and the large number did not match the order. Both are described in the [AI log](AI_LOG.md).
 
 ## Hosting and cost
 
