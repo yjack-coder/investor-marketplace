@@ -1,0 +1,38 @@
+[
+ {
+  "listingId": "P014",
+  "attempt": 1,
+  "bad": [
+   "24,000"
+  ],
+  "concern": "Price plus repairs is $189,000 against a $165,000 after-repair value, a $-24,000 gross spread. A duplex listing 5 bedrooms and only 1 bathroom also raises doubts that both units function as rentals.",
+  "question": "How are the 5 bedrooms and 1 bathroom split between units, and is the duplex use legal?"
+ },
+ {
+  "listingId": "P010",
+  "attempt": 1,
+  "bad": [
+   "22,000"
+  ],
+  "concern": "Price plus repairs of $297,000 exceeds the $275,000 after-repair value, a gross spread of $-22,000. Monthly rent at 0.8% of asking price does little to justify holding it instead.",
+  "question": "Will the seller cut the $256,000 asking price substantially, given 52 days listed and $41,000 in repairs?"
+ },
+ {
+  "listingId": "P010",
+  "attempt": 2,
+  "bad": [
+   "22,000"
+  ],
+  "concern": "The $256,000 asking price plus a $41,000 repair estimate totals $297,000, above the $275,000 after-repair value. That leaves a $-22,000 gross spread, which monthly rent of $1,940 must justify.",
+  "question": "Given the $41,000 repair estimate and $275,000 after-repair value, will the seller reduce the $256,000 asking price?"
+ },
+ {
+  "listingId": "P010",
+  "attempt": 3,
+  "bad": [
+   "22,000"
+  ],
+  "concern": "The $256,000 price plus $41,000 repairs comes to $297,000, above the $275,000 after-repair value, a gross spread of $-22,000. Monthly rent of $1,940 is just 0.8% of price, offering thin support for overpaying.",
+  "question": "Will the seller cut the $256,000 price, given $41,000 in repairs and a $275,000 after-repair value?"
+ }
+]

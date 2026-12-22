@@ -1,0 +1,242 @@
+[
+ {
+  "listingId": "P001",
+  "concern": "The $2,660 rent looks unusually high against a $156,000 asking price, especially with only 2 bedrooms. If that rent is a projection, the 20.5% annual rent share that makes this attractive is unproven.",
+  "question": "Is the $2,660 rent backed by a signed lease and payment history, or is it an estimate?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P002",
+  "concern": "This 3,082 square foot house rents for only $1,520, just 0.8% of asking price monthly. With $217,000 in price plus repairs against a $252,000 after-repair value, weak rent leaves a thin fallback if resale disappoints.",
+  "question": "Is $1,520 an actual lease or an estimate, and why is it so low for 4 bedrooms?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P003",
+  "concern": "A 3 bedroom townhouse with only 1 bathroom needs $56,000 in repairs and has sat 74 days. At $396,000 all-in against a $449,000 after-repair value, the $53,000 gross spread must still absorb every other cost.",
+  "question": "Does the $56,000 repair estimate include adding a bathroom, and what are the HOA fees and rules?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P004",
+  "concern": "A $91,000 gross spread and 21.5% annual rent share still haven't sold this house in 78 days. It was built in 1965, so the $21,000 repair estimate and $2,630 rent both need proof.",
+  "question": "Have any contracts fallen through, and what did inspections reveal about major systems?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P005",
+  "concern": "Price plus repairs reaches $437,000 for 1,955 square feet, leaving a $53,000 gross spread against a $490,000 after-repair value. Monthly rent at 0.9% of price offers a weak fallback if that $251 per square foot value proves optimistic.",
+  "question": "Which comparable sales support the $490,000 after-repair value?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P006",
+  "concern": "A house built in 2013 already needs $27,000 in repairs, equal to 18.8% of asking price, which raises the question of what went wrong. The $42,000 gross spread leaves limited room if that estimate is low.",
+  "question": "What damage or defects require $27,000 in repairs on a house built in 2013?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P007",
+  "concern": "The listing claims 5 bedrooms and 1 bathroom within 1,299 square feet, suggesting cramped or unpermitted rooms. The $461,000 after-repair value, at $355 per square foot against a $221 asking figure, may rest on unsuitable comparable sales.",
+  "question": "Are all 5 bedrooms permitted and legal, and which comparable sales support the $461,000 value?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P008",
+  "concern": "This house offers only 2 bedrooms across 2,630 square feet and has sat 82 days. That layout could limit buyers and renters, putting both the $372,000 after-repair value and $2,720 rent in doubt.",
+  "question": "Do comparable sales and leases supporting $372,000 and $2,720 involve 2 bedroom homes?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P009",
+  "concern": "The status is Pending, so this house may not be available. It dates to 1955 and has 3,059 square feet, yet repairs are estimated at only $31,000, which could badly understate hidden system work.",
+  "question": "Is the pending contract firm, are backup offers accepted, and who prepared the $31,000 repair estimate?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P010",
+  "concern": "Price plus repairs is $297,000, exceeding the $275,000 after-repair value by $22,000. The $41,000 repair estimate leaves no resale margin even if it holds, and rent is just 0.8% of price monthly.",
+  "question": "What supports the $275,000 after-repair value, and will the seller cut the $256,000 price after 52 days listed?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P011",
+  "concern": "The $105,000 gross spread leans on a $313,000 after-repair value, or $177 per sq ft against a $106 asking price per sq ft. With just 2 bedrooms in 1,770 sq ft, buyers may not pay that value.",
+  "question": "Which closed sales of 2-bedroom, 1.5-bathroom homes support the $313,000 after-repair value?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P012",
+  "concern": "The listing is already Pending, so it may not be available. Its appeal rests on $3,690 monthly rent and a $416,000 after-repair value, neither of which has support in the facts, alongside a $46,000 repair estimate.",
+  "question": "Is the pending contract likely to close, and are you accepting backup offers?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P013",
+  "concern": "A $23,000 repair estimate brings cost to $151,000 against a $171,000 after-repair value, leaving only $20,000 gross spread. Monthly rent at 0.9% of price gives little to fall back on if the resale disappoints.",
+  "question": "What contractor bid supports the $23,000 repair estimate, and what major items does it exclude?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P014",
+  "concern": "Price plus repairs is $189,000, above the $165,000 after-repair value. The 5 bedrooms share 1 bathroom in a duplex, so the $1,750 rent and the $36,000 repair estimate may not reflect a workable layout.",
+  "question": "How are the bedrooms and bathroom split between units, and is the $1,750 rent actually being collected?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P015",
+  "concern": "A 2013 house needing $36,000 in repairs suggests something significant may be wrong. It shows 75 days listed despite New status, and its $2,840 rent claim comes from only 2 bedrooms.",
+  "question": "Was this previously listed or under contract, and what damage drives the $36,000 repair estimate?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P016",
+  "concern": "The cheap $49 per sq ft buys 2,802 sq ft with only 2 bedrooms and 1 bathroom, an awkward layout. After 77 days listed, the gross spread is just $11,000.",
+  "question": "Is all of the 2,802 sq ft permitted, heated living space, and why hasn't it sold?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P017",
+  "concern": "The $87,000 gross spread depends on a $273,000 after-repair value, far above the $166,000 asking price, with only a $20,000 repair estimate. The $2,000 rent gives no unit breakdown or occupancy, so income is unverified.",
+  "question": "What are each unit's current rent, lease term and occupancy, and which sales support $273,000?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P018",
+  "concern": "Repairs of $29,000 leave only $19,000 gross spread on a $207,000 after-repair value. This townhouse's 12,666 sq ft lot is unusual, and no HOA dues or maintenance obligations are listed to test the $1,620 rent.",
+  "question": "What are the HOA dues, rental restrictions and owner maintenance duties for this lot?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P019",
+  "concern": "At $324 per sq ft plus a $70,000 repair estimate, total cost is $498,000 for 1,322 sq ft, leaving $22,000 gross spread. Monthly rent at 0.9% of price is a weak fallback after 63 days listed.",
+  "question": "What justifies $428,000 for this house, and will the seller reduce the price after 63 days listed?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P020",
+  "concern": "A townhouse fitting 4 bedrooms into 1,983 sq ft rents for only $1,030, which suggests the bedroom count may not be functional. The $18,000 gross spread leaves little room for surprises in a 1960 build.",
+  "question": "Are all 4 bedrooms permitted and conforming, and what rent does the property actually collect now?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P021",
+  "concern": "The $3,840 rent and $360,000 after-repair value look very rich against a $189,000 ask, yet it shows 46 days listed. A $27,000 repair estimate on 3,113 square feet built in 1973 may be understating the work.",
+  "question": "What comparable sales, signed leases, and contractor bids support the $360,000 value, $3,840 rent, and $27,000 repairs?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P022",
+  "concern": "It is already Pending after 5 days, so you may only get a backup position. The $47,000 gross spread on a $152,000 after-repair value leaves limited cushion for financing, closing, holding, and selling costs, none of which are listed.",
+  "question": "Is the pending contract firm, and are you accepting backup offers on any terms?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P023",
+  "concern": "A 5-bedroom, 2-bathroom townhouse could be a hard layout to resell at $256,000. It shows 87 days listed despite a $106,000 gross spread and New status, which suggests a relisting, a problem, or an optimistic value.",
+  "question": "Was this previously listed or under contract, and are all 5 bedrooms legally permitted?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P024",
+  "concern": "This duplex has only 2 bedrooms and 2 bathrooms across 1,581 square feet, and the unit mix and occupancy are missing. The $1,580 rent is unverified, and losing a tenant could remove a large share of it.",
+  "question": "Is the $1,580 rent actual or projected, for both units, and what are the lease terms?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P025",
+  "concern": "A 3,055-square-foot townhouse with only 2 bedrooms earns just 1.1% of the $218,000 price monthly, with $39,000 in repairs ahead. It sat 86 days before showing Pending, leaving doubt about both demand and availability.",
+  "question": "What is the status of the pending contract, and have earlier buyers canceled after inspection?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P026",
+  "concern": "The after-repair value is only $76 per square foot, leaving a $40,000 gross spread on a 1971 duplex before transaction or holding costs. With 4 bedrooms sharing 3,120 square feet, the space may not earn proportionate rent beyond $2,320.",
+  "question": "What are each unit's current rent, lease expiration, and layout, and which systems are original?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P027",
+  "concern": "A 2014 townhouse needing $39,000 in repairs, or $18 per square foot, raises the question of hidden damage or defects. At $310,000 all-in against a $366,000 value, the $56,000 gross spread has limited room for overruns and selling costs.",
+  "question": "What specifically drives the $39,000 repair estimate on a 2014 build, and are there HOA assessments?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P028",
+  "concern": "Fitting 5 bedrooms and 1.5 bathrooms into 1,453 square feet in a 1958 house suggests tiny rooms or unpermitted conversions. That puts both the $1,600 rent and $163,000 value in doubt, and it is already Pending.",
+  "question": "Do permits and tax records confirm 5 bedrooms, and are backup offers being accepted?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P029",
+  "concern": "A duplex with 4 bedrooms and 3 bathrooms in 872 square feet is hard to believe. If the size or layout is wrong, the $357,000 value, $3,070 rent, and $48 per square foot repair estimate all become unreliable.",
+  "question": "What are the measured square footage and permitted bedroom, bathroom, and unit counts according to county records?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P030",
+  "concern": "The $45,000 gross spread is smaller than the $53,000 repair estimate, so a serious overrun could erase it. Monthly rent is only 1.1% of the $322,000 price, offering a weaker fallback if resale disappoints over $375,000 all-in.",
+  "question": "What explains $53,000 in repairs on a 2009 house, and will the seller reduce the price after 63 days?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P031",
+  "concern": "The $91,000 spread depends on a $256,000 after-repair value, far above the $149,000 asking price, with only $16,000 in repairs. A townhouse showing 5 bedrooms, 2 bathrooms and a 10,548 square foot lot also raises classification questions.",
+  "question": "Which comparable townhouse sales support $256,000, and are all 5 bedrooms and the lot size verified in public records?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P032",
+  "concern": "No after-repair value is given, so there is no evidence that spending $122,000 on price plus repairs creates any equity. Repairs equal 24.5% of the asking price, making the 15.8% annual rent figure look stronger before that work.",
+  "question": "What comparable sales establish the after-repair value, and is $1,290 an actual lease or a projection?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P033",
+  "concern": "No rent is listed, so the fallback if a resale fails is unknown. The $47,000 gross spread rests on a $158,000 after-repair value for a 1958 house with 1 bathroom and $19,000 in estimated repairs.",
+  "question": "What has this house actually rented for, and which comparable sales with 1 bathroom support $158,000?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P034",
+  "concern": "The $57,000 spread assumes $262,000 after repairs, yet the repair estimate is $0 on a 1984 house. If no work is planned, it is unclear what would lift value from $136 to $174 per square foot.",
+  "question": "What justifies $262,000 with $0 in repairs, and has any inspection confirmed that no work is needed?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P035",
+  "concern": "The repair estimate is missing on a 1966 duplex, so the gap between the $142,000 asking price and $238,000 after-repair value cannot be judged. The 20.1% rent figure also ignores whatever that work costs.",
+  "question": "What repairs does the $238,000 value assume, what will they cost, and are both units currently leased at a combined $2,380?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P036",
+  "concern": "The $1,840,000 after-repair value, or $1,296 per square foot, is wildly inconsistent with a $118,000 asking price and $1,380 rent. It looks like a data error, so the $1,696,000 gross spread should be disregarded entirely.",
+  "question": "Is the $1,840,000 after-repair value a typo, and what comparable sales support the correct figure?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P037",
+  "concern": "The $36,000 gross spread is thin against $150,000 in price plus repairs, leaving limited room if the $186,000 value or $18,000 estimate is wrong. The case leans heavily on $2,150 rent from a 1979 duplex.",
+  "question": "Is the $2,150 rent currently collected from both units, and what are the lease terms and payment histories?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P038",
+  "concern": "At $90 per square foot, the price leaves a $45,000 gross spread that depends on reaching $214,000 after $20,000 of work. Annual rent at 13.9% of price offers a modest cushion if that resale value proves optimistic.",
+  "question": "Which comparable sales support $214,000, and is the $20,000 repair figure a contractor bid or an estimate?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P039",
+  "concern": "Price plus repairs is $332,000 against a $341,000 after-repair value, leaving only a $9,000 gross spread. Monthly rent at 0.8% of price gives weak support for holding it instead, and it has been listed 41 days.",
+  "question": "Will the seller cut the $298,000 price substantially, and what have buyers objected to during 41 days listed?",
+  "model": "claude-sonnet-5-6"
+ },
+ {
+  "listingId": "P040",
+  "concern": "No asking price is listed, so neither returns nor equity can be assessed. Repairs of $28,000, or $24 per square foot, on a 1955 house must fit beneath a $149,000 after-repair value alongside whatever the seller wants.",
+  "question": "What is the asking price, and what does the $28,000 repair estimate include and exclude?",
+  "model": "claude-sonnet-5-6"
+ }
+]
